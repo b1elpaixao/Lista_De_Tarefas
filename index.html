@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1,0">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blob"></div> 
+    
+    <div class="container glass-main">
+        <div class="glass-shine"></div>
+
+        <h1 class="main-title">LISTA DE TAREFAS</h1>
+
+        <div class="progress-section">
+            <div class="glass-bar-container">
+                 </div id="progressBar" class="progress-fill"><div>
+            </div>
+            <span class="status-label">Progresso da Jornada</span>
+        <div>
+            
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="O que vamos fazer?" class="liquid-input">
+            <select id="priorityInput" class="liquid-select">
+                <option value="low">BAIXA</option>
+                <option value="medium" selected>MÉDIA</option>
+                <option value="high">ALTA</option>
+            </select>
+            <button id="addTaskBtn" class="liquid-btn-add">+</button>
+        </div>
+
+        <div class="filters-glass">
+            <button class="filter-btn active" data-filter="all">Todas</button>
+            <button class="filter-btn" data-filter="pending">Pendentes</button>
+            <button class="filter-btn" data-filter="completed">Feitas</button>
+        </div>
+
+        <div id="emptyMessage" class="empty-state">Sua Jornada começa aqui...</div>
+        
+        <ul id="taskList"></ul>
+        
+        </div class="footer-actions">
+           <button id="clearCompeltedBtn" class="liquid-btn-clear">Limpar Concluídas</button>
+           </div>
+    <div>
+
+    <div id="toast-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>
